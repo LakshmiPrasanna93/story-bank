@@ -25,6 +25,15 @@ Skills are found from the words you use, and you can also claim a skill yourself
 - **Gaps matter more than scores.** "No story yet" next to a question is the most useful thing on the page.
 - **Stories stay in your browser.** They often mention real people and employers, so nothing is sent anywhere. Clearing your browser data deletes them.
 
+## How it was made
+
+| | |
+|---|---|
+| **My contribution** | I chose the problem and the product direction, and decided what shipped. |
+| **Development** | AI-assisted, under my direction. |
+| **AI in the product** | **None.** It finds skills by keyword, and doesn't write or rewrite your stories. |
+| **Evidence and docs** | 11 tests. No PRD, and no user testing yet. |
+
 ## What it can't do
 
 Finding skills by keyword is rough, so check the tags. It can't tell whether a story is interesting. The two example stories are made up.
